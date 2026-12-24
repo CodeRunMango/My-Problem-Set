@@ -1,4 +1,4 @@
-# Tree Printing
+# Christmas Tree
 
 Print a tree using a nested loop for the leaves and a loop for the trunk (uppercase letters).
 
